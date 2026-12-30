@@ -125,13 +125,6 @@ I solve practical problems with machine learning, data analysis and automation. 
 
 ---
 
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=GVVK-01&show_icons=true&theme=radical&count_private=true" height="150"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=GVVK-01&layout=compact&theme=radical" height="150"/>
-</div>
-
----
-
 ### ✨ **Open To**
 
 Working student jobs and internships in Machine Learning, Data Science, Analytics and BI in Germany
